@@ -1,5 +1,6 @@
-package com.example.security_telusko.demo;
+package com;
 
+import com.Student;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.Getter;
 import org.springframework.security.web.csrf.CsrfToken;
@@ -22,6 +23,7 @@ public class StudentController {
     public List<Student> getStudents(){
         return students;
     }
+
 
 
     @GetMapping("/csrf-token")

@@ -1,4 +1,4 @@
-package com.example.security_telusko.demo;
+package com;
 
 
 import lombok.AllArgsConstructor;
